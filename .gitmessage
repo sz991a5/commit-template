@@ -1,0 +1,7 @@
+# <type>(<scope>): <summary>
+#
+# Types: feat, fix, docs, test, refactor, chore
+# Scopes: cli, install, template, docs, test, config
+#
+# Body: explain why the change is needed.
+# Footer: BREAKING CHANGE, Refs.
