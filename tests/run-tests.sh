@@ -33,6 +33,11 @@ HOME="$TMP/home" "$ROOT/bin/install-commit-template.sh" --target "$TMP/dry" --dr
 [ ! -e "$TMP/dry/.gitmessage" ] || fail "dry-run does not write"
 pass "dry-run is safe"
 
+printf 'custom template\n' > "$TMP/home/.gitmessage"
+HOME="$TMP/home" "$ROOT/bin/install-commit-template.sh" --target "$TMP/home" --no-config >/dev/null
+compgen -G "$TMP/home/.gitmessage.bak.*" >/dev/null || fail "backup created"
+pass "backs up existing template"
+
 HOME="$TMP/home" "$ROOT/bin/install-commit-template.sh" --target "$TMP/home" --uninstall --no-config >/dev/null
 [ ! -e "$TMP/home/.gitmessage" ] || fail "uninstall removes template"
 pass "uninstall removes template"
