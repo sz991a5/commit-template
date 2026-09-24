@@ -1,7 +1,36 @@
 # <type>(<scope>): <summary>
 #
-# Types: feat, fix, docs, test, refactor, chore
-# Scopes: cli, install, template, docs, test, config
+# Summary
+# - use imperative mood
+# - do not end with a period
+# - keep the first line at 50 characters or fewer
 #
-# Body: explain why the change is needed.
-# Footer: BREAKING CHANGE, Refs.
+# Types
+# feat      new behavior
+# fix       bug fix
+# docs      documentation only
+# test      tests and fixtures
+# refactor  behavior-preserving code change
+# chore     maintenance or tooling
+# perf      performance improvement
+#
+# Scopes
+# cli       command-line flags and parsing
+# install   installer and git config handling
+# template  .gitmessage text and scope hints
+# docs      README, examples, and usage notes
+# test      test runner and fixtures
+# config    repository-level defaults
+#
+# Body
+# Explain why the change is needed and what it affects.
+# Wrap lines at 72 characters. Leave a blank line after the summary.
+#
+# Footer
+# BREAKING CHANGE: describe migration steps
+# Refs: #123
+#
+# Examples
+# feat(install): add --dry-run flag
+# fix(template): keep scope hints aligned
+# docs(readme): document uninstall flow
